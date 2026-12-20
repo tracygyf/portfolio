@@ -879,7 +879,7 @@ nav>a,nav div a:is([aria-current],:hover),footer a,.cs-main .bg-pale .cs-next-li
 .amaze .confidential{font-size:var(--caption)}
 .amaze .improvements{margin:var(--s4) 0 var(--s2)}
 .amaze ul{padding-left:1.15em;line-height:1.6}
-.amaze .cs-section li+li{margin-top:12px}
+.amaze .cs-section :where(ul) > li+li{margin-top:12px}
 .cs-main footer .footer-links{display:flex;align-items:center;gap:24px;margin:0;padding:0}
 .cs-main footer .footer-links li{display:flex;margin:0;padding:0}
 .cs-main footer .footer-links a{display:inline-flex;align-items:center;gap:8px;line-height:1.4;min-height:44px;padding:0;white-space:nowrap}
@@ -906,7 +906,7 @@ nav>a,nav div a:is([aria-current],:hover),footer a,.cs-main .bg-pale .cs-next-li
 }
 
 .process-map{display:flex;list-style:none;padding:48px 0 0;margin:0;--drop:clamp(48px,4.6vw,78px)}
-.cs-main .process-map li{position:relative;flex:1;margin-top:calc(var(--i)*var(--drop));text-align:center}
+.cs-main ol.process-map > li{position:relative;flex:1 1 0;min-width:0;margin:calc(var(--i)*var(--drop)) 0 0;text-align:center}
 .process-map svg{position:absolute;top:calc(-1 * var(--drop));left:50%;width:100%;height:calc(2 * var(--drop));overflow:visible;pointer-events:none}
 .process-map path{fill:none;stroke:var(--soft);stroke-opacity:.55;stroke-width:1.25;stroke-dasharray:5 5;vector-effect:non-scaling-stroke}
 .process-map button{position:relative;display:block;width:100%;padding:32px 10px 6px;color:var(--ink);font:500 clamp(18px,1.45vw,23px)/1.25 var(--sans);letter-spacing:-.025em;border:none;background:none;cursor:pointer;text-align:inherit}
@@ -921,7 +921,7 @@ nav>a,nav div a:is([aria-current],:hover),footer a,.cs-main .bg-pale .cs-next-li
 @media(max-width:680px),(min-width:901px) and (max-width:1140px){
 .process-map{display:block;padding:0 0 0 24px}
 .process-map .down{display:block}.process-map .across{display:none}
-.cs-main .process-map li{margin:0;text-align:left}
+.cs-main ol.process-map > li{margin:0;text-align:left}
 .process-map li:not(:last-child){padding-bottom:26px}
 .process-map svg{left:-24px;top:12px;width:24px;height:100%}
 .process-map button{padding:0 0 0 26px}
