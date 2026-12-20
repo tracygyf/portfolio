@@ -1020,7 +1020,9 @@ nav .chapter{display:none}
  nav .section-toggle{margin:0 auto 0 0;gap:10px;flex:1;color:var(--ink);font-size:15px;text-align:left}
  nav .section-toggle svg{order:-1;flex-shrink:0}
  nav .chapter{display:grid;place-items:center;border:0;border-radius:50%;background:var(--panel);color:var(--ink);width:44px;height:44px;cursor:pointer}
- nav .chapter:disabled{opacity:.32;cursor:default}
+ :host(.dark) nav{background:#1b2942;border-color:#61789a;box-shadow:0 6px 22px #0008}
+ :host(.dark) nav .chapter{background:#314666}
+ nav .chapter:disabled{opacity:.42;cursor:default}
  nav .chapter svg{width:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
  nav :focus-visible{outline-offset:-3px}
  .section-drawer .back-work{display:block;margin:0 9% 28px;color:var(--accent);font-size:16px}
